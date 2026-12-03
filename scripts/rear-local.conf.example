@@ -1,0 +1,10 @@
+# Author: Taha Nihad
+# Project: Hetzner Backup - Task 01
+
+OUTPUT=ISO
+BACKUP=NETFS
+BACKUP_URL=iso:///backup
+
+ISO_PREFIX="Taha-Nihad-Task01-Recovery"
+ISO_MKISOFS_BIN="/usr/bin/xorrisofs"
+ISO_DEFAULT="manual"

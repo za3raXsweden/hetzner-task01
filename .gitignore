@@ -1,0 +1,17 @@
+*.iso
+*.vdi
+*.vmdk
+*.raw
+*.img
+*.tar
+*.tar.gz
+*.sql
+*.sql.gz
+*.pem
+*.ppk
+*.key
+*.log
+private*
+hetzner_task01
+.env
+backups/
